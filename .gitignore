@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+.DS_Store
+*.jpg
+*.jpeg
+*.png
+*.heic
+!frontend/src/**/*.png
+!docs/diagrams/**
+!docs/evidence/**

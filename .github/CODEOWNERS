@@ -1,0 +1,12 @@
+# 改到這些路徑時，GitHub 會自動請對應的人審查。組員給了 GitHub 帳號後，換掉下面的帳號。
+*                                   @zplanet0905
+/frontend/                          @zplanet0905   # 前端
+/backend/alembic/                   @zplanet0905   # 資料庫
+/backend/seed/                      @zplanet0905   # 資料庫
+/backend/app/m1_account/            @zplanet0905   # M1 負責人
+/backend/app/m2_intake/             @zplanet0905   # M2 負責人
+/backend/app/m3_inventory/          @zplanet0905   # M3 負責人
+/backend/app/m4_recommend/          @zplanet0905   # M4 負責人
+/backend/app/m7_shopping/           @zplanet0905   # M7 負責人
+/backend/app/shared/                @zplanet0905   # M1 負責人
+/docs/05-sds.md                     @zplanet0905   # 前端＋功能負責人
